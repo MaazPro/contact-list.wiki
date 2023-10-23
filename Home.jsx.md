@@ -1,15 +1,14 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: This line imports React, along with the `useEffect` and `useState` hooks, from the 'react' package. These are essential for building React components, managing side effects, and managing state within functional components.
+* Line 2: This line imports the Axios library, which is used for making HTTP requests in React applications. 
+* Line 4: Defines react functional component `Home.jsx`
+* Line 5 - 6: These lines declare two pieces of state using the `useState` hook. "data" will store the original data fetched from the server, and "record" will store the filtered data to be displayed.
+* Line 8 -13:  This is a side effect hook that runs when the component is mounted. It fetches data from the "https://jsonplaceholder.typicode.com/users" "URL" using Axios and updates the "data" state with the response.
+* Line 14: catch statement to catch and print errors if the request to the server is not successful.
+* Line 16 - 20: This is a function that filters the data based on user input. It sets the "record" state to contain only the items whose "name" property matches the user's input. The function is called when the input element's value changes.
+* Line 21: The `return` section contains JSX, which defines the structure and content of the component's user interface.
+* Line 24 -35: An input element for searching users with styling, and an `onChange` event handler, "Filter," is assigned to it to update the "record" state based on user input.
+* Line 37 - 56: A table is defined with headers for "ID," "Name," "Email," and "Phone." Inside the table body, the component maps over the "record" state and displays the filtered user data in rows. It uses the "map" method to generate a row for each user. A unique `key"` is assigned to each row element to help React efficiently update and re-render components. The data properties such as "d.id," "d.name," "d.email," and "d.phone" are used to populate the table cells with user information.
+
 ```javascript
 1 import React, {useEffect, useState} from 'react';
 2 import axios from 'axios'; 
